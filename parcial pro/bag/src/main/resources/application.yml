@@ -1,0 +1,11 @@
+spring:
+    r2dbc:
+      url: r2dbc:mysql://localhost:3306/bagdb
+      username: root
+      password: chanel0124
+    sql:
+      init:
+        mode: never
+        schema-locations: classpath:schema.sql
+server:
+    port: 8080
